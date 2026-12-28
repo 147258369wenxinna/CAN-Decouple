@@ -12,3 +12,4 @@ results_smoke/
 results_repro/
 tables/
 *_report.txt
+.pytest_cache/
