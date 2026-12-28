@@ -1,0 +1,43 @@
+=== RECORDING vs MAIN (paired task x method, n=112) ===
+rec-main clean AUC                 n=112 mean=-0.0905 [-0.1175,-0.0644] p=8.888e-06 med=-0.0026
+rec-main PGD AUC                   n=112 mean=-0.1913 [-0.2435,-0.1415] p=4.112e-09 med=-0.0872
+rec-main ECE                       n=112 mean=+0.0075 [-0.0048,+0.0195] p=0.1856 med=+0.0035
+
+=== RECORDING method means ===
+erm      clean=0.9125 pgd=0.7040 ece=0.3878 gen_gap=-0.0384
+dann     clean=0.9051 pgd=0.7184 ece=0.3613 gen_gap=-0.0465
+erm_at   clean=0.8902 pgd=0.7603 ece=0.3695 gen_gap=+0.0258
+dann_at  clean=0.9042 pgd=0.7552 ece=0.3689 gen_gap=+0.0093
+
+=== RECORDING AT effects (paired n=28) ===
+ERM+AT - ERM   auc_clean    mean=-0.0223 [-0.0424,-0.0076] p=0.000113
+ERM+AT - ERM   auc_pgd_010  mean=+0.0563 [-0.0166,+0.1298] p=0.0188
+ERM+AT - ERM   ece          mean=-0.0183 [-0.0399,+0.0031] p=0.178
+DANN+AT - DANN auc_clean    mean=-0.0010 [-0.0120,+0.0128] p=0.628
+DANN+AT - DANN auc_pgd_010  mean=+0.0367 [-0.0059,+0.0742] p=0.0012
+DANN+AT - DANN ece          mean=+0.0076 [-0.0121,+0.0309] p=0.728
+DANN - ERM     auc_clean    mean=-0.0074 [-0.0168,+0.0004] p=0.0926
+DANN - ERM     auc_pgd_010  mean=+0.0144 [-0.0371,+0.0640] p=0.683
+DANN - ERM     ece          mean=-0.0265 [-0.0430,-0.0116] p=0.00142
+
+=== RECORDING counts ===
+ n_train: min=16236 med=16385 max=16633
+ n_val: min=1680 med=1680 max=1680
+ n_cal: min=1680 med=1680 max=1680
+ n_test: min=400 med=400 max=400
+ test_pos frac range 0.5 0.5
+ source groups ['21']
+ clean AUC range 0.563 1.0
+
+=== ATTACK eps=0.20 means ===
+erm      pgd5=0.7317 pgd10=0.7292 pgd20=0.7291 asr10=0.0608 full10=0.0575
+dann     pgd5=0.7741 pgd10=0.7722 pgd20=0.7721 asr10=0.0597 full10=0.0548
+erm_at   pgd5=0.8585 pgd10=0.8573 pgd20=0.8570 asr10=0.0441 full10=0.0416
+dann_at  pgd5=0.8751 pgd10=0.8741 pgd20=0.8740 asr10=0.0214 full10=0.0196
+
+=== ATTACK AT effect at eps=0.20 (PGD10) ===
+ERM+AT - ERM   mean=+0.1281 p=0.00137
+DANN+AT - DANN mean=+0.1019 p=0.000145
+
+=== ATTACK n_attack ===
+ min/med/max 200 200 200

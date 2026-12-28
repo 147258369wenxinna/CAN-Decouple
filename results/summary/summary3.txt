@@ -1,0 +1,24 @@
+=== per-method rerun vs main (n=28 each) ===
+ erm      clean rerun=0.9125 main=0.9941 d=-0.0816 [-0.1335,-0.0344] p=0.0436
+ erm      pgd   rerun=0.7040 main=0.9118 d=-0.2078 [-0.3182,-0.0987] p=0.00374
+ erm      ece   rerun=0.3878 main=0.3582 d=+0.0296 [+0.0059,+0.0526] p=0.0298
+ dann     clean rerun=0.9051 main=0.9941 d=-0.0889 [-0.1434,-0.0400] p=0.0188
+ dann     pgd   rerun=0.7184 main=0.9207 d=-0.2023 [-0.3036,-0.1055] p=0.00106
+ dann     ece   rerun=0.3613 main=0.3575 d=+0.0038 [-0.0274,+0.0331] p=0.711
+ erm_at   clean rerun=0.8902 main=0.9935 d=-0.1033 [-0.1637,-0.0487] p=0.0201
+ erm_at   pgd   rerun=0.7603 main=0.9347 d=-0.1743 [-0.2680,-0.0815] p=0.00663
+ erm_at   ece   rerun=0.3695 main=0.3629 d=+0.0067 [-0.0131,+0.0257] p=0.537
+ dann_at  clean rerun=0.9042 main=0.9922 d=-0.0880 [-0.1468,-0.0386] p=0.0225
+ dann_at  pgd   rerun=0.7552 main=0.9359 d=-0.1807 [-0.2759,-0.0886] p=0.0014
+ dann_at  ece   rerun=0.3689 main=0.3789 d=-0.0100 [-0.0316,+0.0114] p=0.438
+
+=== AT contrasts within rerun (n=28) ===
+ ERM+AT-ERM   clean mean=-0.0223 [-0.0424,-0.0076] p=0.000113
+ ERM+AT-ERM   pgd   mean=+0.0563 [-0.0166,+0.1298] p=0.0188
+ ERM+AT-ERM   ece   mean=-0.0183 [-0.0399,+0.0031] p=0.178
+ DANN+AT-DANN clean mean=-0.0010 [-0.0120,+0.0128] p=0.628
+ DANN+AT-DANN pgd   mean=+0.0367 [-0.0059,+0.0742] p=0.0012
+ DANN+AT-DANN ece   mean=+0.0076 [-0.0121,+0.0309] p=0.728
+ DANN-ERM     clean mean=-0.0074 [-0.0168,+0.0004] p=0.0926
+ DANN-ERM     pgd   mean=+0.0144 [-0.0371,+0.0640] p=0.683
+ DANN-ERM     ece   mean=-0.0265 [-0.0430,-0.0116] p=0.00142

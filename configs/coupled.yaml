@@ -1,0 +1,29 @@
+# Reference configuration for the centralized 2x2 grid (exp_coupling.py).
+# These values mirror the CLI defaults used for the paper. The script takes
+# flags, not YAML; this file documents the settings and can drive a wrapper.
+data: data/raw/ctt
+cache: cache_ctt
+out: results_repro
+protocol: coupled            # coupled | lovo | loafo
+families: [dos, fuzzy, rpm, gear, speed, interval, standstill]
+methods: [erm, dann, erm_at, dann_at]
+seeds: 5                     # use 1 for loafo
+seed0: 0
+epochs: 30
+lr: 1.0e-3
+batch_size: 64
+pos_weight: 5.0
+n_ids: 128
+window_s: 0.2
+stride_s: 0.1
+topk: 5
+clip: 10.0
+win_per_group: 800
+files_per_group: 3
+eval_per_group: 80
+target_per_group: 200
+eps_train: 0.10
+eps_eval: [0.05, 0.10, 0.20]
+pgd_steps: 5
+dann_lambda: 0.10
+calibration: prior           # prior | balanced

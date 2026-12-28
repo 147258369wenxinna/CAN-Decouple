@@ -1,0 +1,44 @@
+=== RECORDING: forester vs others ===
+ forester: n=28 clean=0.6672 pgd=0.4247 ece=0.3683
+ others: n=84 clean=0.9816 pgd=0.8377 ece=0.3731
+
+=== RECORDING AT effects by group (PGD) ===
+ forester ERM+AT-ERM   n=7 mean=+0.0995 p=0.0156
+ forester DANN+AT-DANN n=7 mean=+0.0583 p=0.0156
+ others   ERM+AT-ERM   n=21 mean=+0.0419 p=0.126
+ others   DANN+AT-DANN n=21 mean=+0.0295 p=0.0141
+
+=== RECORDING per-vehicle means ===
+ impala     clean=0.9736 pgd=0.9543
+ traverse   clean=0.9990 pgd=0.8018
+ silverado  clean=0.9724 pgd=0.7571
+ forester   clean=0.6672 pgd=0.4247
+
+=== ATTACK clean-detected counts (out of 200) ===
+ erm      mean=191.1 min=160 max=200 recall=0.9557
+ dann     mean=192.5 min=163 max=200 recall=0.9625
+ erm_at   mean=193.7 min=158 max=200 recall=0.9684
+ dann_at  mean=192.4 min=158 max=200 recall=0.9621
+
+=== ATTACK ASR eps=0.10 by variant (conditional / full), % ===
+ pgd5       2.14/1.93  2.56/2.36  2.52/2.41  1.29/1.16
+ pgd10      2.14/1.93  2.58/2.38  2.52/2.41  1.29/1.16
+ pgd20      2.14/1.93  2.58/2.38  2.52/2.41  1.29/1.16
+ pgd10rs3   2.14/1.93  2.65/2.45  2.52/2.41  1.29/1.16
+ pgd10src   2.50/2.27  3.23/3.00  3.12/2.96  1.46/1.32
+ fgsm       2.13/1.91  2.46/2.27  2.46/2.36  1.29/1.16
+
+=== ATTACK eps=0.20 ASR ===
+ pgd5       6.06/5.73  5.93/5.45  4.41/4.16  2.14/1.96
+ pgd10      6.08/5.75  5.97/5.48  4.41/4.16  2.14/1.96
+ pgd20      6.08/5.75  5.99/5.50  4.41/4.16  2.14/1.96
+
+=== ATTACK paired PGD10 vs PGD5 / restarts (ASR full) ===
+ erm      pgd10-pgd5 mean=+0.000pp p=nan
+ erm      rs3-pgd10  mean=+0.000pp p=nan
+ dann     pgd10-pgd5 mean=+0.018pp p=0.317
+ dann     rs3-pgd10  mean=+0.071pp p=0.0452
+ erm_at   pgd10-pgd5 mean=+0.000pp p=nan
+ erm_at   rs3-pgd10  mean=-0.000pp p=0.705
+ dann_at  pgd10-pgd5 mean=+0.000pp p=nan
+ dann_at  rs3-pgd10  mean=+0.000pp p=nan

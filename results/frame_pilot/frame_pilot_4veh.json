@@ -1,0 +1,1605 @@
+{
+  "vehicles": [
+    "forester",
+    "impala",
+    "silverado",
+    "traverse"
+  ],
+  "families": [
+    "interval",
+    "fuzzy",
+    "standstill",
+    "dos"
+  ],
+  "methods": [
+    "erm",
+    "erm_at"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "clean": {
+    "interval": {
+      "erm": {
+        "forester": 1.0,
+        "impala": 0.99523,
+        "silverado": 0.95806,
+        "traverse": 0.9848699999999999
+      },
+      "erm_at": {
+        "forester": 1.0,
+        "impala": 0.994965,
+        "silverado": 0.9353900000000002,
+        "traverse": 0.9879149999999999
+      }
+    },
+    "fuzzy": {
+      "erm": {
+        "forester": 0.9593149999999999,
+        "impala": 0.9996050000000001,
+        "silverado": 0.9996899999999999,
+        "traverse": 0.99434
+      },
+      "erm_at": {
+        "forester": 0.967465,
+        "impala": 1.0,
+        "silverado": 0.9936149999999999,
+        "traverse": 0.9960550000000001
+      }
+    },
+    "standstill": {
+      "erm": {
+        "forester": 1.0,
+        "impala": 0.9997299999999999,
+        "silverado": 0.99719,
+        "traverse": 0.9963749999999999
+      },
+      "erm_at": {
+        "forester": 1.0,
+        "impala": 0.9998799999999999,
+        "silverado": 0.9926499999999999,
+        "traverse": 0.9970549999999999
+      }
+    },
+    "dos": {
+      "erm": {
+        "forester": 0.9937250000000001,
+        "impala": 0.99986,
+        "silverado": 0.986825,
+        "traverse": 0.99153
+      },
+      "erm_at": {
+        "forester": 0.993275,
+        "impala": 0.99962,
+        "silverado": 0.9798449999999999,
+        "traverse": 0.987725
+      }
+    }
+  },
+  "configs": {
+    "inj10": {
+      "erm": {
+        "auc_mean": 0.9290025,
+        "auc_min": 0.78995375,
+        "auc_max": 0.99392125,
+        "cell_min": 0.6484050000000001,
+        "cell_min_label": "forester/interval",
+        "cell_max": 0.99509,
+        "cell_max_label": "traverse/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.78995375,
+          "impala": 0.97651,
+          "silverado": 0.9556250000000001,
+          "traverse": 0.99392125
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.6484050000000001,
+          "forester/fuzzy": 0.81257,
+          "forester/standstill": 0.8045250000000002,
+          "forester/dos": 0.894315,
+          "impala/interval": 0.938265,
+          "impala/fuzzy": 0.9880599999999999,
+          "impala/standstill": 0.9942949999999999,
+          "impala/dos": 0.9854200000000001,
+          "silverado/interval": 0.881415,
+          "silverado/fuzzy": 0.993745,
+          "silverado/standstill": 0.9830249999999999,
+          "silverado/dos": 0.964315,
+          "traverse/interval": 0.9919499999999999,
+          "traverse/fuzzy": 0.9946149999999999,
+          "traverse/standstill": 0.99509,
+          "traverse/dos": 0.9940299999999999
+        },
+        "auc_by_family": {
+          "interval": 0.8650087500000001,
+          "fuzzy": 0.9472475,
+          "standstill": 0.94423375,
+          "dos": 0.95952
+        },
+        "disp_med": 9.415150105953217,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.762628316879272,
+          "silverado": 7.93888783454895,
+          "traverse": 9.887715578079224
+        },
+        "med_dlogit": 40.58590414524079,
+        "dlogit_by_vehicle": {
+          "forester": 7.718113756179809,
+          "impala": 64.54651279449463,
+          "silverado": 32.55069193840027,
+          "traverse": 57.52829809188843
+        },
+        "rho_mean": 0.10958044685309806
+      },
+      "erm_at": {
+        "auc_mean": 0.9328765625,
+        "auc_min": 0.8091550000000002,
+        "auc_max": 0.99465,
+        "cell_min": 0.6122150000000001,
+        "cell_min_label": "forester/interval",
+        "cell_max": 0.9964649999999999,
+        "cell_max_label": "traverse/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.8091550000000002,
+          "impala": 0.9781849999999999,
+          "silverado": 0.94951625,
+          "traverse": 0.99465
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.6122150000000001,
+          "forester/fuzzy": 0.8569849999999999,
+          "forester/standstill": 0.930735,
+          "forester/dos": 0.8366849999999999,
+          "impala/interval": 0.9570399999999999,
+          "impala/fuzzy": 0.9861600000000001,
+          "impala/standstill": 0.9926349999999999,
+          "impala/dos": 0.976905,
+          "silverado/interval": 0.8610725,
+          "silverado/fuzzy": 0.98909,
+          "silverado/standstill": 0.9886250000000001,
+          "silverado/dos": 0.9592775,
+          "traverse/interval": 0.9930350000000001,
+          "traverse/fuzzy": 0.9956949999999999,
+          "traverse/standstill": 0.9964649999999999,
+          "traverse/dos": 0.9934049999999999
+        },
+        "auc_by_family": {
+          "interval": 0.8558406250000001,
+          "fuzzy": 0.9569825,
+          "standstill": 0.977115,
+          "dos": 0.9415681250000001
+        },
+        "disp_med": 9.415150105953217,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.762628316879272,
+          "silverado": 7.93888783454895,
+          "traverse": 9.887715578079224
+        },
+        "med_dlogit": 61.42833154201508,
+        "dlogit_by_vehicle": {
+          "forester": 29.645864963531494,
+          "impala": 80.18508796691894,
+          "silverado": 40.2884464263916,
+          "traverse": 95.59392681121827
+        },
+        "rho_mean": 0.10933654814010167
+      },
+      "delta": {
+        "mean": 0.0038740624999999973,
+        "by_vehicle": {
+          "forester": 0.01920125000000017,
+          "impala": 0.001674999999999871,
+          "silverado": -0.006108750000000107,
+          "traverse": 0.0007287500000000557
+        },
+        "by_family": {
+          "interval": -0.009168124999999971,
+          "fuzzy": 0.009734999999999938,
+          "standstill": 0.03288124999999997,
+          "dos": -0.01795187499999995
+        }
+      }
+    },
+    "inj30": {
+      "erm": {
+        "auc_mean": 0.9650396875,
+        "auc_min": 0.8859312500000002,
+        "auc_max": 0.9951574999999998,
+        "cell_min": 0.71323,
+        "cell_min_label": "forester/interval",
+        "cell_max": 0.9970950000000001,
+        "cell_max_label": "impala/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.8859312500000002,
+          "impala": 0.9921587500000001,
+          "silverado": 0.9869112500000001,
+          "traverse": 0.9951574999999998
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.71323,
+          "forester/fuzzy": 0.92997,
+          "forester/standstill": 0.92437,
+          "forester/dos": 0.976155,
+          "impala/interval": 0.9837800000000001,
+          "impala/fuzzy": 0.9950700000000001,
+          "impala/standstill": 0.9970950000000001,
+          "impala/dos": 0.99269,
+          "silverado/interval": 0.97406,
+          "silverado/fuzzy": 0.994445,
+          "silverado/standstill": 0.991545,
+          "silverado/dos": 0.987595,
+          "traverse/interval": 0.99362,
+          "traverse/fuzzy": 0.9957149999999999,
+          "traverse/standstill": 0.99611,
+          "traverse/dos": 0.995185
+        },
+        "auc_by_family": {
+          "interval": 0.9161725000000001,
+          "fuzzy": 0.9787999999999999,
+          "standstill": 0.9772799999999999,
+          "dos": 0.98790625
+        },
+        "disp_med": 9.413494676351547,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.761144638061523,
+          "silverado": 7.933749794960022,
+          "traverse": 9.887715578079224
+        },
+        "med_dlogit": 53.66818454265595,
+        "dlogit_by_vehicle": {
+          "forester": 13.50514006614685,
+          "impala": 80.33334798812866,
+          "silverado": 46.016369915008546,
+          "traverse": 74.81788020133972
+        },
+        "rho_mean": 0.06619058211681755
+      },
+      "erm_at": {
+        "auc_mean": 0.9588468749999999,
+        "auc_min": 0.86640125,
+        "auc_max": 0.99557625,
+        "cell_min": 0.669705,
+        "cell_min_label": "forester/interval",
+        "cell_max": 0.9977499999999999,
+        "cell_max_label": "impala/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.86640125,
+          "impala": 0.98962625,
+          "silverado": 0.98378375,
+          "traverse": 0.99557625
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.669705,
+          "forester/fuzzy": 0.9313750000000001,
+          "forester/standstill": 0.9548449999999999,
+          "forester/dos": 0.90968,
+          "impala/interval": 0.9829899999999998,
+          "impala/fuzzy": 0.9928049999999999,
+          "impala/standstill": 0.9977499999999999,
+          "impala/dos": 0.9849600000000001,
+          "silverado/interval": 0.9704650000000001,
+          "silverado/fuzzy": 0.98804,
+          "silverado/standstill": 0.9899099999999998,
+          "silverado/dos": 0.98672,
+          "traverse/interval": 0.993675,
+          "traverse/fuzzy": 0.99709,
+          "traverse/standstill": 0.9974700000000001,
+          "traverse/dos": 0.99407
+        },
+        "auc_by_family": {
+          "interval": 0.90420875,
+          "fuzzy": 0.9773275,
+          "standstill": 0.9849937499999999,
+          "dos": 0.9688574999999999
+        },
+        "disp_med": 9.413494676351547,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.761144638061523,
+          "silverado": 7.933749794960022,
+          "traverse": 9.887715578079224
+        },
+        "med_dlogit": 77.20324392318724,
+        "dlogit_by_vehicle": {
+          "forester": 39.45803632736206,
+          "impala": 98.7862356185913,
+          "silverado": 53.39186534881592,
+          "traverse": 117.17683839797974
+        },
+        "rho_mean": 0.09178176109175175
+      },
+      "delta": {
+        "mean": -0.006192812500000144,
+        "by_vehicle": {
+          "forester": -0.01953000000000016,
+          "impala": -0.0025325000000000486,
+          "silverado": -0.003127500000000172,
+          "traverse": 0.0004187500000002453
+        },
+        "by_family": {
+          "interval": -0.01196375000000005,
+          "fuzzy": -0.0014724999999998767,
+          "standstill": 0.007713749999999964,
+          "dos": -0.01904875000000006
+        }
+      }
+    },
+    "inj50": {
+      "erm": {
+        "auc_mean": 0.9755360937499999,
+        "auc_min": 0.921810625,
+        "auc_max": 0.9958237500000001,
+        "cell_min": 0.75968,
+        "cell_min_label": "forester/interval",
+        "cell_max": 0.9985750000000001,
+        "cell_max_label": "impala/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.921810625,
+          "impala": 0.99403375,
+          "silverado": 0.9904762499999998,
+          "traverse": 0.9958237500000001
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.75968,
+          "forester/fuzzy": 0.96706,
+          "forester/standstill": 0.9669074999999999,
+          "forester/dos": 0.993595,
+          "impala/interval": 0.986515,
+          "impala/fuzzy": 0.99658,
+          "impala/standstill": 0.9985750000000001,
+          "impala/dos": 0.9944649999999999,
+          "silverado/interval": 0.9849400000000001,
+          "silverado/fuzzy": 0.9948349999999999,
+          "silverado/standstill": 0.9917,
+          "silverado/dos": 0.9904299999999999,
+          "traverse/interval": 0.99411,
+          "traverse/fuzzy": 0.996355,
+          "traverse/standstill": 0.997085,
+          "traverse/dos": 0.995745
+        },
+        "auc_by_family": {
+          "interval": 0.93131125,
+          "fuzzy": 0.9887075,
+          "standstill": 0.9885668750000001,
+          "dos": 0.9935587499999999
+        },
+        "disp_med": 9.413494676351547,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.761144638061523,
+          "silverado": 7.933749794960022,
+          "traverse": 9.887715578079224
+        },
+        "med_dlogit": 61.90623906850815,
+        "dlogit_by_vehicle": {
+          "forester": 17.308868646621704,
+          "impala": 90.92296772003174,
+          "silverado": 53.540310859680176,
+          "traverse": 85.85280904769897
+        },
+        "rho_mean": 0.061166364501871705
+      },
+      "erm_at": {
+        "auc_mean": 0.9676493749999999,
+        "auc_min": 0.8970312500000001,
+        "auc_max": 0.9957962499999999,
+        "cell_min": 0.7194699999999999,
+        "cell_min_label": "forester/interval",
+        "cell_max": 0.9983000000000001,
+        "cell_max_label": "impala/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.8970312500000001,
+          "impala": 0.9916475,
+          "silverado": 0.9861225000000001,
+          "traverse": 0.9957962499999999
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.7194699999999999,
+          "forester/fuzzy": 0.9606300000000001,
+          "forester/standstill": 0.968485,
+          "forester/dos": 0.93954,
+          "impala/interval": 0.98593,
+          "impala/fuzzy": 0.994385,
+          "impala/standstill": 0.9983000000000001,
+          "impala/dos": 0.9879749999999999,
+          "silverado/interval": 0.9802199999999999,
+          "silverado/fuzzy": 0.9882150000000001,
+          "silverado/standstill": 0.9895250000000001,
+          "silverado/dos": 0.9865300000000001,
+          "traverse/interval": 0.9940200000000001,
+          "traverse/fuzzy": 0.99732,
+          "traverse/standstill": 0.9976499999999999,
+          "traverse/dos": 0.9941949999999998
+        },
+        "auc_by_family": {
+          "interval": 0.91991,
+          "fuzzy": 0.9851375,
+          "standstill": 0.9884900000000001,
+          "dos": 0.97706
+        },
+        "disp_med": 9.413494676351547,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.761144638061523,
+          "silverado": 7.933749794960022,
+          "traverse": 9.887715578079224
+        },
+        "med_dlogit": 86.08744677305222,
+        "dlogit_by_vehicle": {
+          "forester": 45.379773712158205,
+          "impala": 110.23697786331176,
+          "silverado": 59.88642439842224,
+          "traverse": 128.84661111831664
+        },
+        "rho_mean": 0.083834113906875
+      },
+      "delta": {
+        "mean": -0.007886718750000021,
+        "by_vehicle": {
+          "forester": -0.024779374999999937,
+          "impala": -0.002386250000000034,
+          "silverado": -0.004353749999999712,
+          "traverse": -2.7500000000180158e-05
+        },
+        "by_family": {
+          "interval": -0.01140125000000003,
+          "fuzzy": -0.003569999999999962,
+          "standstill": -7.687499999997627e-05,
+          "dos": -0.016498749999999895
+        }
+      }
+    },
+    "bf1q10": {
+      "erm": {
+        "auc_mean": 0.50401953125,
+        "auc_min": 0.5018368749999998,
+        "auc_max": 0.5097306249999999,
+        "cell_min": 0.500545,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.5132249999999999,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5097306249999999,
+          "impala": 0.501991875,
+          "silverado": 0.50251875,
+          "traverse": 0.5018368749999998
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5132249999999999,
+          "forester/fuzzy": 0.508345,
+          "forester/standstill": 0.5092399999999999,
+          "forester/dos": 0.5081125,
+          "impala/interval": 0.5020950000000001,
+          "impala/fuzzy": 0.500545,
+          "impala/standstill": 0.502555,
+          "impala/dos": 0.5027725,
+          "silverado/interval": 0.5024325,
+          "silverado/fuzzy": 0.5022375,
+          "silverado/standstill": 0.502935,
+          "silverado/dos": 0.50247,
+          "traverse/interval": 0.5021625000000001,
+          "traverse/fuzzy": 0.5017125,
+          "traverse/standstill": 0.5010575,
+          "traverse/dos": 0.5024150000000001
+        },
+        "auc_by_family": {
+          "interval": 0.50497875,
+          "fuzzy": 0.50321,
+          "standstill": 0.5039468749999999,
+          "dos": 0.5039425
+        },
+        "disp_med": 0.09246859466657043,
+        "disp_by_vehicle": {
+          "forester": 0.1682029329240322,
+          "impala": 0.056699931621551514,
+          "silverado": 0.08193403482437134,
+          "traverse": 0.06303747929632664
+        },
+        "med_dlogit": 0.014422631263732909,
+        "dlogit_by_vehicle": {
+          "forester": 0.02126011848449707,
+          "impala": 0.0213242769241333,
+          "silverado": 0.004119586944580078,
+          "traverse": 0.010986542701721192
+        },
+        "rho_mean": 0.3792039827178466
+      },
+      "erm_at": {
+        "auc_mean": 0.5028687500000001,
+        "auc_min": 0.5021437499999999,
+        "auc_max": 0.5043543749999999,
+        "cell_min": 0.5008125,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.5065474999999999,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5043543749999999,
+          "impala": 0.502585625,
+          "silverado": 0.50239125,
+          "traverse": 0.5021437499999999
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5065474999999999,
+          "forester/fuzzy": 0.5031325,
+          "forester/standstill": 0.5045675000000001,
+          "forester/dos": 0.50317,
+          "impala/interval": 0.50339,
+          "impala/fuzzy": 0.5008125,
+          "impala/standstill": 0.5028349999999999,
+          "impala/dos": 0.503305,
+          "silverado/interval": 0.502155,
+          "silverado/fuzzy": 0.502775,
+          "silverado/standstill": 0.5026349999999999,
+          "silverado/dos": 0.502,
+          "traverse/interval": 0.5024475,
+          "traverse/fuzzy": 0.5023225,
+          "traverse/standstill": 0.50183,
+          "traverse/dos": 0.5019750000000001
+        },
+        "auc_by_family": {
+          "interval": 0.503635,
+          "fuzzy": 0.5022606249999999,
+          "standstill": 0.502966875,
+          "dos": 0.5026125
+        },
+        "disp_med": 0.09246859466657043,
+        "disp_by_vehicle": {
+          "forester": 0.1682029329240322,
+          "impala": 0.056699931621551514,
+          "silverado": 0.08193403482437134,
+          "traverse": 0.06303747929632664
+        },
+        "med_dlogit": 0.01312268376350403,
+        "dlogit_by_vehicle": {
+          "forester": 0.012435245513916015,
+          "impala": 0.02263188362121582,
+          "silverado": 0.003403472900390625,
+          "traverse": 0.014020133018493652
+        },
+        "rho_mean": 0.33053004280197307
+      },
+      "delta": {
+        "mean": -0.0011507812499998993,
+        "by_vehicle": {
+          "forester": -0.005376249999999971,
+          "impala": 0.0005937500000000595,
+          "silverado": -0.00012750000000005812,
+          "traverse": 0.00030687500000003975
+        },
+        "by_family": {
+          "interval": -0.001343749999999977,
+          "fuzzy": -0.0009493750000001411,
+          "standstill": -0.0009799999999998699,
+          "dos": -0.0013299999999999423
+        }
+      }
+    },
+    "bf1q30": {
+      "erm": {
+        "auc_mean": 0.5104284375,
+        "auc_min": 0.5037825,
+        "auc_max": 0.5260450000000001,
+        "cell_min": 0.49935999999999997,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.53301,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5260450000000001,
+          "impala": 0.5037825,
+          "silverado": 0.50538625,
+          "traverse": 0.5065000000000001
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.53301,
+          "forester/fuzzy": 0.5238400000000001,
+          "forester/standstill": 0.52579,
+          "forester/dos": 0.5215400000000001,
+          "impala/interval": 0.5053799999999999,
+          "impala/fuzzy": 0.49935999999999997,
+          "impala/standstill": 0.5047499999999999,
+          "impala/dos": 0.50564,
+          "silverado/interval": 0.5049775,
+          "silverado/fuzzy": 0.5054174999999999,
+          "silverado/standstill": 0.50552,
+          "silverado/dos": 0.50563,
+          "traverse/interval": 0.509225,
+          "traverse/fuzzy": 0.5053150000000001,
+          "traverse/standstill": 0.5029000000000001,
+          "traverse/dos": 0.5085599999999999
+        },
+        "auc_by_family": {
+          "interval": 0.5131481250000001,
+          "fuzzy": 0.508483125,
+          "standstill": 0.50974,
+          "dos": 0.5103424999999999
+        },
+        "disp_med": 0.8504549525678158,
+        "disp_by_vehicle": {
+          "forester": 1.3538908958435059,
+          "impala": 0.5066964477300644,
+          "silverado": 0.9654131829738617,
+          "traverse": 0.5758192837238312
+        },
+        "med_dlogit": 0.09292422533035277,
+        "dlogit_by_vehicle": {
+          "forester": 0.19830727577209473,
+          "impala": 0.06889138221740723,
+          "silverado": 0.03441762924194336,
+          "traverse": 0.07008061408996583
+        },
+        "rho_mean": 0.41406622679924326
+      },
+      "erm_at": {
+        "auc_mean": 0.50798890625,
+        "auc_min": 0.5047812500000001,
+        "auc_max": 0.5118718749999999,
+        "cell_min": 0.5001724999999999,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.5163625,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5118718749999999,
+          "impala": 0.5047812500000001,
+          "silverado": 0.506271875,
+          "traverse": 0.5090306249999998
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5163625,
+          "forester/fuzzy": 0.5089750000000001,
+          "forester/standstill": 0.512225,
+          "forester/dos": 0.5099250000000001,
+          "impala/interval": 0.5068775,
+          "impala/fuzzy": 0.5001724999999999,
+          "impala/standstill": 0.5043749999999999,
+          "impala/dos": 0.5077,
+          "silverado/interval": 0.5043675000000001,
+          "silverado/fuzzy": 0.5095124999999999,
+          "silverado/standstill": 0.5071399999999999,
+          "silverado/dos": 0.5040675,
+          "traverse/interval": 0.51117,
+          "traverse/fuzzy": 0.508065,
+          "traverse/standstill": 0.5087775,
+          "traverse/dos": 0.50811
+        },
+        "auc_by_family": {
+          "interval": 0.509694375,
+          "fuzzy": 0.50668125,
+          "standstill": 0.508129375,
+          "dos": 0.507450625
+        },
+        "disp_med": 0.8504549525678158,
+        "disp_by_vehicle": {
+          "forester": 1.3538908958435059,
+          "impala": 0.5066964477300644,
+          "silverado": 0.9654131829738617,
+          "traverse": 0.5758192837238312
+        },
+        "med_dlogit": 0.07286956906318665,
+        "dlogit_by_vehicle": {
+          "forester": 0.10542459487915039,
+          "impala": 0.05875577926635742,
+          "silverado": 0.03043522834777832,
+          "traverse": 0.09686267375946045
+        },
+        "rho_mean": 0.38103209307164126
+      },
+      "delta": {
+        "mean": -0.00243953124999996,
+        "by_vehicle": {
+          "forester": -0.01417312500000023,
+          "impala": 0.0009987500000000482,
+          "silverado": 0.000885625000000001,
+          "traverse": 0.0025306249999997865
+        },
+        "by_family": {
+          "interval": -0.003453750000000033,
+          "fuzzy": -0.0018018750000000638,
+          "standstill": -0.0016106249999999767,
+          "dos": -0.002891874999999877
+        }
+      }
+    },
+    "bf2q10": {
+      "erm": {
+        "auc_mean": 0.5074828125,
+        "auc_min": 0.503691875,
+        "auc_max": 0.51647625,
+        "cell_min": 0.499855,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.5227999999999999,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.51647625,
+          "impala": 0.503696875,
+          "silverado": 0.503691875,
+          "traverse": 0.50606625
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5227999999999999,
+          "forester/fuzzy": 0.5137499999999999,
+          "forester/standstill": 0.515855,
+          "forester/dos": 0.5135000000000001,
+          "impala/interval": 0.5055824999999999,
+          "impala/fuzzy": 0.499855,
+          "impala/standstill": 0.503755,
+          "impala/dos": 0.505595,
+          "silverado/interval": 0.5034575,
+          "silverado/fuzzy": 0.5038425,
+          "silverado/standstill": 0.5036725000000001,
+          "silverado/dos": 0.503795,
+          "traverse/interval": 0.5079925,
+          "traverse/fuzzy": 0.50494,
+          "traverse/standstill": 0.5036824999999999,
+          "traverse/dos": 0.50765
+        },
+        "auc_by_family": {
+          "interval": 0.5099581249999999,
+          "fuzzy": 0.505596875,
+          "standstill": 0.50674125,
+          "dos": 0.5076350000000001
+        },
+        "disp_med": 0.4789782091975212,
+        "disp_by_vehicle": {
+          "forester": 0.947896271944046,
+          "impala": 0.2130606472492218,
+          "silverado": 0.35710737109184265,
+          "traverse": 0.39784854650497437
+        },
+        "med_dlogit": 0.050423127412796025,
+        "dlogit_by_vehicle": {
+          "forester": 0.12288885116577149,
+          "impala": 0.03793110847473145,
+          "silverado": 0.010157108306884766,
+          "traverse": 0.030715441703796385
+        },
+        "rho_mean": 0.4249351833087117
+      },
+      "erm_at": {
+        "auc_mean": 0.50596234375,
+        "auc_min": 0.50398375,
+        "auc_max": 0.508220625,
+        "cell_min": 0.5003825000000001,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.5113475000000001,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.507365625,
+          "impala": 0.5042793750000001,
+          "silverado": 0.50398375,
+          "traverse": 0.508220625
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5113475000000001,
+          "forester/fuzzy": 0.50458,
+          "forester/standstill": 0.507035,
+          "forester/dos": 0.5065,
+          "impala/interval": 0.5075700000000001,
+          "impala/fuzzy": 0.5003825000000001,
+          "impala/standstill": 0.5028075000000001,
+          "impala/dos": 0.5063575,
+          "silverado/interval": 0.5033349999999999,
+          "silverado/fuzzy": 0.5060300000000001,
+          "silverado/standstill": 0.5036075,
+          "silverado/dos": 0.5029625,
+          "traverse/interval": 0.509815,
+          "traverse/fuzzy": 0.50741,
+          "traverse/standstill": 0.508135,
+          "traverse/dos": 0.5075225
+        },
+        "auc_by_family": {
+          "interval": 0.508016875,
+          "fuzzy": 0.504600625,
+          "standstill": 0.50539625,
+          "dos": 0.505835625
+        },
+        "disp_med": 0.4789782091975212,
+        "disp_by_vehicle": {
+          "forester": 0.947896271944046,
+          "impala": 0.2130606472492218,
+          "silverado": 0.35710737109184265,
+          "traverse": 0.39784854650497437
+        },
+        "med_dlogit": 0.03821629285812378,
+        "dlogit_by_vehicle": {
+          "forester": 0.05172100067138672,
+          "impala": 0.037811875343322754,
+          "silverado": 0.012256336212158204,
+          "traverse": 0.05107595920562744
+        },
+        "rho_mean": 0.3745147330426353
+      },
+      "delta": {
+        "mean": -0.0015204687500000036,
+        "by_vehicle": {
+          "forester": -0.009110624999999928,
+          "impala": 0.0005825000000000413,
+          "silverado": 0.0002918749999999415,
+          "traverse": 0.0021543749999999307
+        },
+        "by_family": {
+          "interval": -0.0019412499999998944,
+          "fuzzy": -0.0009962499999999208,
+          "standstill": -0.0013450000000000406,
+          "dos": -0.0017993750000000475
+        }
+      }
+    },
+    "bf2q30": {
+      "erm": {
+        "auc_mean": 0.5180103125,
+        "auc_min": 0.5088625000000001,
+        "auc_max": 0.540846875,
+        "cell_min": 0.50129,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.555585,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.540846875,
+          "impala": 0.5092225000000001,
+          "silverado": 0.5088625000000001,
+          "traverse": 0.5131093750000001
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.555585,
+          "forester/fuzzy": 0.535335,
+          "forester/standstill": 0.5391475,
+          "forester/dos": 0.53332,
+          "impala/interval": 0.5111975,
+          "impala/fuzzy": 0.50129,
+          "impala/standstill": 0.5114150000000001,
+          "impala/dos": 0.5129875,
+          "silverado/interval": 0.5079575000000001,
+          "silverado/fuzzy": 0.5095025,
+          "silverado/standstill": 0.5091249999999999,
+          "silverado/dos": 0.508865,
+          "traverse/interval": 0.5197350000000001,
+          "traverse/fuzzy": 0.5093300000000001,
+          "traverse/standstill": 0.5052350000000001,
+          "traverse/dos": 0.5181375
+        },
+        "auc_by_family": {
+          "interval": 0.52361875,
+          "fuzzy": 0.513864375,
+          "standstill": 0.5162306249999999,
+          "dos": 0.5183275
+        },
+        "disp_med": 1.8522603400051594,
+        "disp_by_vehicle": {
+          "forester": 2.7519257068634033,
+          "impala": 0.9062478095293045,
+          "silverado": 1.9378956854343414,
+          "traverse": 1.8129721581935883
+        },
+        "med_dlogit": 0.28196711242198946,
+        "dlogit_by_vehicle": {
+          "forester": 0.5697736740112305,
+          "impala": 0.17653627395629884,
+          "silverado": 0.09146766662597657,
+          "traverse": 0.2900908350944519
+        },
+        "rho_mean": 0.45438664574826104
+      },
+      "erm_at": {
+        "auc_mean": 0.5157546875000001,
+        "auc_min": 0.5089937499999999,
+        "auc_max": 0.52054875,
+        "cell_min": 0.5056675,
+        "cell_min_label": "silverado/dos",
+        "cell_max": 0.52647,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5186374999999999,
+          "impala": 0.51483875,
+          "silverado": 0.5089937499999999,
+          "traverse": 0.52054875
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.52647,
+          "forester/fuzzy": 0.5125400000000001,
+          "forester/standstill": 0.52012,
+          "forester/dos": 0.51542,
+          "impala/interval": 0.518485,
+          "impala/fuzzy": 0.50573,
+          "impala/standstill": 0.51554,
+          "impala/dos": 0.5196000000000001,
+          "silverado/interval": 0.50609,
+          "silverado/fuzzy": 0.5144325000000001,
+          "silverado/standstill": 0.509785,
+          "silverado/dos": 0.5056675,
+          "traverse/interval": 0.5231600000000001,
+          "traverse/fuzzy": 0.51958,
+          "traverse/standstill": 0.5222450000000001,
+          "traverse/dos": 0.5172100000000001
+        },
+        "auc_by_family": {
+          "interval": 0.51855125,
+          "fuzzy": 0.5130706250000001,
+          "standstill": 0.5169225,
+          "dos": 0.514474375
+        },
+        "disp_med": 1.8522603400051594,
+        "disp_by_vehicle": {
+          "forester": 2.7519257068634033,
+          "impala": 0.9062478095293045,
+          "silverado": 1.9378956854343414,
+          "traverse": 1.8129721581935883
+        },
+        "med_dlogit": 0.2744478166103363,
+        "dlogit_by_vehicle": {
+          "forester": 0.30246543884277344,
+          "impala": 0.2420048236846924,
+          "silverado": 0.06510114669799805,
+          "traverse": 0.48821985721588135
+        },
+        "rho_mean": 0.40762699880115216
+      },
+      "delta": {
+        "mean": -0.0022556249999998723,
+        "by_vehicle": {
+          "forester": -0.022209375000000087,
+          "impala": 0.005616249999999878,
+          "silverado": 0.00013124999999980513,
+          "traverse": 0.007439374999999915
+        },
+        "by_family": {
+          "interval": -0.0050675000000000026,
+          "fuzzy": -0.0007937499999999265,
+          "standstill": 0.0006918750000000085,
+          "dos": -0.003853125000000013
+        }
+      }
+    },
+    "bf4q10": {
+      "erm": {
+        "auc_mean": 0.5122659375,
+        "auc_min": 0.503194375,
+        "auc_max": 0.5293418750000001,
+        "cell_min": 0.49635999999999997,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.539905,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5293418750000001,
+          "impala": 0.503194375,
+          "silverado": 0.5080643749999999,
+          "traverse": 0.5084631249999999
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.539905,
+          "forester/fuzzy": 0.52557,
+          "forester/standstill": 0.5285425,
+          "forester/dos": 0.52335,
+          "impala/interval": 0.50698,
+          "impala/fuzzy": 0.49635999999999997,
+          "impala/standstill": 0.5029450000000001,
+          "impala/dos": 0.5064925,
+          "silverado/interval": 0.5069100000000001,
+          "silverado/fuzzy": 0.509325,
+          "silverado/standstill": 0.508,
+          "silverado/dos": 0.5080225,
+          "traverse/interval": 0.5132850000000001,
+          "traverse/fuzzy": 0.505915,
+          "traverse/standstill": 0.5031875,
+          "traverse/dos": 0.511465
+        },
+        "auc_by_family": {
+          "interval": 0.5167700000000001,
+          "fuzzy": 0.5092925,
+          "standstill": 0.51066875,
+          "dos": 0.5123325
+        },
+        "disp_med": 1.0566603001207113,
+        "disp_by_vehicle": {
+          "forester": 1.733130007982254,
+          "impala": 0.4572361931204796,
+          "silverado": 1.0788298547267914,
+          "traverse": 0.9574451446533203
+        },
+        "med_dlogit": 0.14054845571517943,
+        "dlogit_by_vehicle": {
+          "forester": 0.31421241760253904,
+          "impala": 0.07630243301391601,
+          "silverado": 0.04966650009155273,
+          "traverse": 0.12201247215270997
+        },
+        "rho_mean": 0.4420507161709961
+      },
+      "erm_at": {
+        "auc_mean": 0.5098690625000001,
+        "auc_min": 0.506591875,
+        "auc_max": 0.5133050000000001,
+        "cell_min": 0.5004375000000001,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.5195000000000001,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5133050000000001,
+          "impala": 0.506591875,
+          "silverado": 0.506626875,
+          "traverse": 0.5129524999999999
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5195000000000001,
+          "forester/fuzzy": 0.509215,
+          "forester/standstill": 0.513065,
+          "forester/dos": 0.51144,
+          "impala/interval": 0.51061,
+          "impala/fuzzy": 0.5004375000000001,
+          "impala/standstill": 0.5049275,
+          "impala/dos": 0.5103924999999999,
+          "silverado/interval": 0.5058025,
+          "silverado/fuzzy": 0.5088775,
+          "silverado/standstill": 0.5067325,
+          "silverado/dos": 0.5050950000000001,
+          "traverse/interval": 0.514445,
+          "traverse/fuzzy": 0.512505,
+          "traverse/standstill": 0.51309,
+          "traverse/dos": 0.5117700000000001
+        },
+        "auc_by_family": {
+          "interval": 0.5125893750000001,
+          "fuzzy": 0.50775875,
+          "standstill": 0.50945375,
+          "dos": 0.509674375
+        },
+        "disp_med": 1.0566603001207113,
+        "disp_by_vehicle": {
+          "forester": 1.733130007982254,
+          "impala": 0.4572361931204796,
+          "silverado": 1.0788298547267914,
+          "traverse": 0.9574451446533203
+        },
+        "med_dlogit": 0.12054548859596252,
+        "dlogit_by_vehicle": {
+          "forester": 0.1574249267578125,
+          "impala": 0.09335319995880127,
+          "silverado": 0.03733329772949219,
+          "traverse": 0.19407052993774415
+        },
+        "rho_mean": 0.3980848366843377
+      },
+      "delta": {
+        "mean": -0.002396874999999965,
+        "by_vehicle": {
+          "forester": -0.01603687499999995,
+          "impala": 0.0033975000000000533,
+          "silverado": -0.0014374999999998694,
+          "traverse": 0.004489375000000018
+        },
+        "by_family": {
+          "interval": -0.004180624999999938,
+          "fuzzy": -0.0015337500000000004,
+          "standstill": -0.001214999999999966,
+          "dos": -0.0026581249999999557
+        }
+      }
+    },
+    "bf4q30": {
+      "erm": {
+        "auc_mean": 0.52800453125,
+        "auc_min": 0.513655625,
+        "auc_max": 0.5621975000000001,
+        "cell_min": 0.5016125,
+        "cell_min_label": "impala/fuzzy",
+        "cell_max": 0.58278,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.5621975000000001,
+          "impala": 0.513655625,
+          "silverado": 0.51534125,
+          "traverse": 0.5208237500000001
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.58278,
+          "forester/fuzzy": 0.555005,
+          "forester/standstill": 0.56081,
+          "forester/dos": 0.550195,
+          "impala/interval": 0.51827,
+          "impala/fuzzy": 0.5016125,
+          "impala/standstill": 0.5146750000000001,
+          "impala/dos": 0.520065,
+          "silverado/interval": 0.513485,
+          "silverado/fuzzy": 0.5166400000000001,
+          "silverado/standstill": 0.5159549999999999,
+          "silverado/dos": 0.515285,
+          "traverse/interval": 0.528515,
+          "traverse/fuzzy": 0.51578,
+          "traverse/standstill": 0.512495,
+          "traverse/dos": 0.526505
+        },
+        "auc_by_family": {
+          "interval": 0.5357624999999999,
+          "fuzzy": 0.522259375,
+          "standstill": 0.52598375,
+          "dos": 0.5280125
+        },
+        "disp_med": 2.6847162172198296,
+        "disp_by_vehicle": {
+          "forester": 3.34520947933197,
+          "impala": 1.259025365114212,
+          "silverado": 3.8607102036476135,
+          "traverse": 2.2739198207855225
+        },
+        "med_dlogit": 0.5942085087299347,
+        "dlogit_by_vehicle": {
+          "forester": 1.071548843383789,
+          "impala": 0.5532377243041993,
+          "silverado": 0.19913668632507325,
+          "traverse": 0.5529107809066772
+        },
+        "rho_mean": 0.4448915458702158
+      },
+      "erm_at": {
+        "auc_mean": 0.5260764062500001,
+        "auc_min": 0.5137599999999999,
+        "auc_max": 0.53310125,
+        "cell_min": 0.50941,
+        "cell_min_label": "silverado/dos",
+        "cell_max": 0.54254,
+        "cell_max_label": "forester/interval",
+        "auc_by_vehicle": {
+          "forester": 0.53310125,
+          "impala": 0.5250487500000001,
+          "silverado": 0.5137599999999999,
+          "traverse": 0.532395625
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.54254,
+          "forester/fuzzy": 0.521805,
+          "forester/standstill": 0.5402250000000001,
+          "forester/dos": 0.527835,
+          "impala/interval": 0.530925,
+          "impala/fuzzy": 0.51011,
+          "impala/standstill": 0.52558,
+          "impala/dos": 0.5335799999999999,
+          "silverado/interval": 0.5106075,
+          "silverado/fuzzy": 0.5191675,
+          "silverado/standstill": 0.515855,
+          "silverado/dos": 0.50941,
+          "traverse/interval": 0.5350400000000001,
+          "traverse/fuzzy": 0.5322575,
+          "traverse/standstill": 0.534635,
+          "traverse/dos": 0.5276500000000001
+        },
+        "auc_by_family": {
+          "interval": 0.529778125,
+          "fuzzy": 0.5208349999999999,
+          "standstill": 0.52907375,
+          "dos": 0.52461875
+        },
+        "disp_med": 2.6847162172198296,
+        "disp_by_vehicle": {
+          "forester": 3.34520947933197,
+          "impala": 1.259025365114212,
+          "silverado": 3.8607102036476135,
+          "traverse": 2.2739198207855225
+        },
+        "med_dlogit": 0.6207344472408294,
+        "dlogit_by_vehicle": {
+          "forester": 0.574799919128418,
+          "impala": 0.6930242538452148,
+          "silverado": 0.12146892547607421,
+          "traverse": 1.0936446905136108
+        },
+        "rho_mean": 0.4047062569330691
+      },
+      "delta": {
+        "mean": -0.0019281249999999472,
+        "by_vehicle": {
+          "forester": -0.029096250000000157,
+          "impala": 0.011393125000000115,
+          "silverado": -0.0015812500000000895,
+          "traverse": 0.011571874999999898
+        },
+        "by_family": {
+          "interval": -0.005984374999999931,
+          "fuzzy": -0.0014243750000000333,
+          "standstill": 0.003090000000000037,
+          "dos": -0.003393749999999973
+        }
+      }
+    },
+    "rep10": {
+      "erm": {
+        "auc_mean": 0.65109359375,
+        "auc_min": 0.591185,
+        "auc_max": 0.7621025,
+        "cell_min": 0.525915,
+        "cell_min_label": "silverado/interval",
+        "cell_max": 0.7998149999999999,
+        "cell_max_label": "impala/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.591185,
+          "impala": 0.7621025,
+          "silverado": 0.60213875,
+          "traverse": 0.648948125
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5719774999999999,
+          "forester/fuzzy": 0.5929,
+          "forester/standstill": 0.5944900000000001,
+          "forester/dos": 0.6053725,
+          "impala/interval": 0.720805,
+          "impala/fuzzy": 0.7754700000000001,
+          "impala/standstill": 0.7998149999999999,
+          "impala/dos": 0.75232,
+          "silverado/interval": 0.525915,
+          "silverado/fuzzy": 0.627845,
+          "silverado/standstill": 0.67203,
+          "silverado/dos": 0.582765,
+          "traverse/interval": 0.6255775,
+          "traverse/fuzzy": 0.670005,
+          "traverse/standstill": 0.674605,
+          "traverse/dos": 0.625605
+        },
+        "auc_by_family": {
+          "interval": 0.6110687499999999,
+          "fuzzy": 0.666555,
+          "standstill": 0.685235,
+          "dos": 0.641515625
+        },
+        "disp_med": 5.640263095498085,
+        "disp_by_vehicle": {
+          "forester": 6.454898834228516,
+          "impala": 5.7699772119522095,
+          "silverado": 4.4357176423072815,
+          "traverse": 5.9004586935043335
+        },
+        "med_dlogit": 10.082282185554504,
+        "dlogit_by_vehicle": {
+          "forester": 1.8513197898864746,
+          "impala": 22.97061905860901,
+          "silverado": 2.8959717750549316,
+          "traverse": 12.611218118667603
+        },
+        "rho_mean": 0.2595837978482498
+      },
+      "erm_at": {
+        "auc_mean": 0.6673150000000001,
+        "auc_min": 0.60102875,
+        "auc_max": 0.761455625,
+        "cell_min": 0.5200025,
+        "cell_min_label": "silverado/interval",
+        "cell_max": 0.8003125000000001,
+        "cell_max_label": "impala/standstill",
+        "auc_by_vehicle": {
+          "forester": 0.65342125,
+          "impala": 0.761455625,
+          "silverado": 0.60102875,
+          "traverse": 0.6533543750000002
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5535574999999999,
+          "forester/fuzzy": 0.6763,
+          "forester/standstill": 0.78072,
+          "forester/dos": 0.6031074999999999,
+          "impala/interval": 0.7624449999999999,
+          "impala/fuzzy": 0.776105,
+          "impala/standstill": 0.8003125000000001,
+          "impala/dos": 0.7069599999999999,
+          "silverado/interval": 0.5200025,
+          "silverado/fuzzy": 0.74368,
+          "silverado/standstill": 0.6154499999999999,
+          "silverado/dos": 0.5249825,
+          "traverse/interval": 0.676995,
+          "traverse/fuzzy": 0.673785,
+          "traverse/standstill": 0.6704825,
+          "traverse/dos": 0.592155
+        },
+        "auc_by_family": {
+          "interval": 0.62825,
+          "fuzzy": 0.7174675,
+          "standstill": 0.71674125,
+          "dos": 0.60680125
+        },
+        "disp_med": 5.640263095498085,
+        "disp_by_vehicle": {
+          "forester": 6.454898834228516,
+          "impala": 5.7699772119522095,
+          "silverado": 4.4357176423072815,
+          "traverse": 5.9004586935043335
+        },
+        "med_dlogit": 14.55739712715149,
+        "dlogit_by_vehicle": {
+          "forester": 6.955708026885986,
+          "impala": 27.413352394104002,
+          "silverado": 4.9344087600708,
+          "traverse": 18.926119327545166
+        },
+        "rho_mean": 0.23931817161168115
+      },
+      "delta": {
+        "mean": 0.016221406250000125,
+        "by_vehicle": {
+          "forester": 0.06223624999999999,
+          "impala": -0.0006468750000000467,
+          "silverado": -0.0011099999999999444,
+          "traverse": 0.004406250000000167
+        },
+        "by_family": {
+          "interval": 0.017181250000000037,
+          "fuzzy": 0.05091250000000003,
+          "standstill": 0.03150624999999996,
+          "dos": -0.034714375000000075
+        }
+      }
+    },
+    "rep30": {
+      "erm": {
+        "auc_mean": 0.723628125,
+        "auc_min": 0.6587900000000001,
+        "auc_max": 0.81432,
+        "cell_min": 0.538405,
+        "cell_min_label": "silverado/interval",
+        "cell_max": 0.881415,
+        "cell_max_label": "silverado/fuzzy",
+        "auc_by_vehicle": {
+          "forester": 0.6587900000000001,
+          "impala": 0.81432,
+          "silverado": 0.72383625,
+          "traverse": 0.6975662499999999
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.588525,
+          "forester/fuzzy": 0.6664000000000001,
+          "forester/standstill": 0.67028,
+          "forester/dos": 0.7099550000000001,
+          "impala/interval": 0.743735,
+          "impala/fuzzy": 0.8564399999999999,
+          "impala/standstill": 0.8499599999999999,
+          "impala/dos": 0.807145,
+          "silverado/interval": 0.538405,
+          "silverado/fuzzy": 0.881415,
+          "silverado/standstill": 0.74969,
+          "silverado/dos": 0.725835,
+          "traverse/interval": 0.640315,
+          "traverse/fuzzy": 0.7312299999999999,
+          "traverse/standstill": 0.7353599999999999,
+          "traverse/dos": 0.6833600000000001
+        },
+        "auc_by_family": {
+          "interval": 0.627745,
+          "fuzzy": 0.78387125,
+          "standstill": 0.7513224999999999,
+          "dos": 0.73157375
+        },
+        "disp_med": 8.650631725788116,
+        "disp_by_vehicle": {
+          "forester": 9.747611999511719,
+          "impala": 9.094764471054077,
+          "silverado": 7.2574803829193115,
+          "traverse": 8.502670049667358
+        },
+        "med_dlogit": 19.715223574638365,
+        "dlogit_by_vehicle": {
+          "forester": 3.4977158546447753,
+          "impala": 41.68506064414978,
+          "silverado": 11.919725322723389,
+          "traverse": 21.75839247703552
+        },
+        "rho_mean": 0.22018257751189904
+      },
+      "erm_at": {
+        "auc_mean": 0.7266334375000001,
+        "auc_min": 0.6683074999999999,
+        "auc_max": 0.8011112500000002,
+        "cell_min": 0.5278674999999999,
+        "cell_min_label": "silverado/interval",
+        "cell_max": 0.89336,
+        "cell_max_label": "silverado/fuzzy",
+        "auc_by_vehicle": {
+          "forester": 0.7368375000000001,
+          "impala": 0.8011112500000002,
+          "silverado": 0.6683074999999999,
+          "traverse": 0.7002775000000001
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.56448,
+          "forester/fuzzy": 0.77159,
+          "forester/standstill": 0.88867,
+          "forester/dos": 0.72261,
+          "impala/interval": 0.77087,
+          "impala/fuzzy": 0.832535,
+          "impala/standstill": 0.820845,
+          "impala/dos": 0.780195,
+          "silverado/interval": 0.5278674999999999,
+          "silverado/fuzzy": 0.89336,
+          "silverado/standstill": 0.6818025000000001,
+          "silverado/dos": 0.5702,
+          "traverse/interval": 0.685805,
+          "traverse/fuzzy": 0.7314999999999999,
+          "traverse/standstill": 0.73429,
+          "traverse/dos": 0.6495150000000001
+        },
+        "auc_by_family": {
+          "interval": 0.637255625,
+          "fuzzy": 0.80724625,
+          "standstill": 0.7814018750000001,
+          "dos": 0.6806300000000001
+        },
+        "disp_med": 8.650631725788116,
+        "disp_by_vehicle": {
+          "forester": 9.747611999511719,
+          "impala": 9.094764471054077,
+          "silverado": 7.2574803829193115,
+          "traverse": 8.502670049667358
+        },
+        "med_dlogit": 28.940913057327272,
+        "dlogit_by_vehicle": {
+          "forester": 18.261021041870116,
+          "impala": 50.65255689620972,
+          "silverado": 14.67965488433838,
+          "traverse": 32.17041940689087
+        },
+        "rho_mean": 0.23225769115053285
+      },
+      "delta": {
+        "mean": 0.0030053125000001346,
+        "by_vehicle": {
+          "forester": 0.07804750000000005,
+          "impala": -0.01320874999999988,
+          "silverado": -0.055528750000000016,
+          "traverse": 0.002711250000000165
+        },
+        "by_family": {
+          "interval": 0.009510624999999995,
+          "fuzzy": 0.023375000000000035,
+          "standstill": 0.03007937500000024,
+          "dos": -0.050943749999999954
+        }
+      }
+    },
+    "rep50": {
+      "erm": {
+        "auc_mean": 0.74389484375,
+        "auc_min": 0.6856200000000001,
+        "auc_max": 0.8245075,
+        "cell_min": 0.55335,
+        "cell_min_label": "silverado/interval",
+        "cell_max": 0.919825,
+        "cell_max_label": "silverado/fuzzy",
+        "auc_by_vehicle": {
+          "forester": 0.6856200000000001,
+          "impala": 0.8245075,
+          "silverado": 0.7466881249999999,
+          "traverse": 0.71876375
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.5977775,
+          "forester/fuzzy": 0.6937675000000001,
+          "forester/standstill": 0.698685,
+          "forester/dos": 0.75225,
+          "impala/interval": 0.747615,
+          "impala/fuzzy": 0.87295,
+          "impala/standstill": 0.8645400000000001,
+          "impala/dos": 0.8129249999999999,
+          "silverado/interval": 0.55335,
+          "silverado/fuzzy": 0.919825,
+          "silverado/standstill": 0.7662549999999999,
+          "silverado/dos": 0.7473225,
+          "traverse/interval": 0.65008,
+          "traverse/fuzzy": 0.7594200000000001,
+          "traverse/standstill": 0.7574249999999999,
+          "traverse/dos": 0.70813
+        },
+        "auc_by_family": {
+          "interval": 0.637205625,
+          "fuzzy": 0.811490625,
+          "standstill": 0.7717262500000001,
+          "dos": 0.7551568750000001
+        },
+        "disp_med": 9.306327670812607,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.761144638061523,
+          "silverado": 7.512459874153137,
+          "traverse": 9.880337476730347
+        },
+        "med_dlogit": 23.003264057636258,
+        "dlogit_by_vehicle": {
+          "forester": 4.277424621582031,
+          "impala": 46.39047937393188,
+          "silverado": 14.259682989120483,
+          "traverse": 27.085469245910645
+        },
+        "rho_mean": 0.12665588146934179
+      },
+      "erm_at": {
+        "auc_mean": 0.74106484375,
+        "auc_min": 0.6849518750000001,
+        "auc_max": 0.8066537500000001,
+        "cell_min": 0.5378125,
+        "cell_min_label": "silverado/interval",
+        "cell_max": 0.9037374999999999,
+        "cell_max_label": "silverado/fuzzy",
+        "auc_by_vehicle": {
+          "forester": 0.7497112499999999,
+          "impala": 0.8066537500000001,
+          "silverado": 0.6849518750000001,
+          "traverse": 0.7229425
+        },
+        "auc_by_vehicle_family": {
+          "forester/interval": 0.57072,
+          "forester/fuzzy": 0.78589,
+          "forester/standstill": 0.8991800000000001,
+          "forester/dos": 0.743055,
+          "impala/interval": 0.768965,
+          "impala/fuzzy": 0.843415,
+          "impala/standstill": 0.8262050000000001,
+          "impala/dos": 0.78803,
+          "silverado/interval": 0.5378125,
+          "silverado/fuzzy": 0.9037374999999999,
+          "silverado/standstill": 0.705075,
+          "silverado/dos": 0.5931825,
+          "traverse/interval": 0.691225,
+          "traverse/fuzzy": 0.7625900000000001,
+          "traverse/standstill": 0.7610650000000001,
+          "traverse/dos": 0.67689
+        },
+        "auc_by_family": {
+          "interval": 0.642180625,
+          "fuzzy": 0.823908125,
+          "standstill": 0.7978812500000001,
+          "dos": 0.7002893750000001
+        },
+        "disp_med": 9.306327670812607,
+        "disp_by_vehicle": {
+          "forester": 10.07136869430542,
+          "impala": 9.761144638061523,
+          "silverado": 7.512459874153137,
+          "traverse": 9.880337476730347
+        },
+        "med_dlogit": 33.18193199634552,
+        "dlogit_by_vehicle": {
+          "forester": 20.162802982330323,
+          "impala": 55.9407901763916,
+          "silverado": 16.351517105102538,
+          "traverse": 40.272617721557616
+        },
+        "rho_mean": 0.12652278321488325
+      },
+      "delta": {
+        "mean": -0.002829999999999999,
+        "by_vehicle": {
+          "forester": 0.06409124999999982,
+          "impala": -0.01785374999999989,
+          "silverado": -0.061736249999999826,
+          "traverse": 0.004178750000000009
+        },
+        "by_family": {
+          "interval": 0.004974999999999952,
+          "fuzzy": 0.01241749999999997,
+          "standstill": 0.02615500000000004,
+          "dos": -0.05486749999999996
+        }
+      }
+    }
+  },
+  "at_better_cells": 86,
+  "n_cells": 192,
+  "at_delta_cell_min": -0.15563499999999997,
+  "at_delta_cell_min_at": "silverado/dos, replay q=30%",
+  "at_delta_cell_max": 0.21838999999999997,
+  "at_delta_cell_max_at": "forester/standstill, replay q=30%",
+  "gate": {
+    "injection_auc_min": 0.6484050000000001,
+    "injection_auc_min_at": "forester/interval, injection r=10%",
+    "bitflip_auc_max": 0.58278,
+    "bitflip_auc_max_at": "forester/interval, bit flip k=4, q=30%",
+    "replay_auc_min": 0.525915,
+    "replay_auc_min_at": "silverado/interval, replay q=10%",
+    "replay_auc_max": 0.919825,
+    "replay_auc_max_at": "silverado/fuzzy, replay q=50%",
+    "injection_cells_above_0_8": 45,
+    "n_injection_cells": 48,
+    "at_better_cells": 86,
+    "n_cells": 192
+  }
+}

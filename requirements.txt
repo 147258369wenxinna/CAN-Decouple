@@ -1,0 +1,10 @@
+# Python 3.13.x, CPU-only. Install torch from the CPU index first:
+#   python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.3
+pandas==3.0.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+pytest==9.0.2
+
+# scipy is used by stats_ext.py, analysis/table3_stats.py, and cluster_sensitivity.py
+scipy==1.17.1

@@ -1,0 +1,27 @@
+# Reference configuration for the federated 2x2 grid (exp_fed.py).
+# Four LOVO folds: three training vehicles are clients, the held-out vehicle
+# is the target. Methods cross {FedAvg, FedProx} x {no AT, AT}.
+data: data/raw/ctt
+cache: cache_ctt
+out: results_repro
+methods: [fedavg, fedprox, fedavg_at, fedprox_at]
+seeds: 5
+rounds: 15
+local_epochs: 2
+lr: 1.0e-3
+batch_size: 64
+pos_weight: 5.0
+prox_mu: 0.01
+n_ids: 128
+window_s: 0.2
+stride_s: 0.1
+topk: 5
+clip: 10.0
+win_per_group: 800
+files_per_group: 3
+eval_per_group: 80
+target_per_group: 200
+eps_train: 0.10
+eps_eval: [0.05, 0.10, 0.20]
+pgd_steps: 5
+calibration: prior

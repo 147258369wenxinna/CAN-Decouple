@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "Generalization-Robustness-Calibration Decoupling in Cross-Vehicle CAN Intrusion Detection: A Feature-Space White-Box Study"
+authors:
+  - family-names: Na
+    given-names: Wenxin
+    orcid: "https://orcid.org/0009-0001-4121-1299"
+  - family-names: Yang
+    given-names: Yingwei
+type: software
+license: MIT
+date-released: 2027-01-10
+preferred-citation:
+  type: article
+  title: "Generalization-Robustness-Calibration Decoupling in Cross-Vehicle CAN Intrusion Detection: A Feature-Space White-Box Study"
+  authors:
+    - family-names: Na
+      given-names: Wenxin
+      orcid: "https://orcid.org/0009-0001-4121-1299"
+    - family-names: Yang
+      given-names: Yingwei
+  journal: "IEEE Transactions on Vehicular Technology"
+  year: 2027

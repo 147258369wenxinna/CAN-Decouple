@@ -1,0 +1,30 @@
+# Reference threat model and attack-evaluation settings.
+# The adversary is white-box and perturbs all 129 x 32 normalized node-feature
+# entries of a window. The budget is L_inf <= eps * sigma, where sigma is the
+# per-feature standard deviation of the normalized TARGET evaluation features
+# (floored at 1e-3). Training uses source-batch sigma instead.
+main_eps: 0.10
+eps_grid: [0.05, 0.10, 0.20]
+
+pgd:
+  steps: 5
+  step_size: eps/2
+  random_start: false
+  restarts: 0
+  loss: cross_entropy
+  node_mask: none
+  re_clip_to_normalization_range: false
+
+fgsm:
+  steps: 1
+
+sigma:
+  main: target-evaluation per-feature std, floor 1.0e-3
+  sensitivity: source-training per-feature std (tools/c28_attack_sensitivity.py)
+
+sensitivity_study:
+  pgd_steps: [5, 10, 20]
+  random_restarts: 3        # at eps = 0.10, 10 steps, per-sample worst case
+  source_sigma_variant: true
+  fgsm_control: true
+  eps_0_20: true
