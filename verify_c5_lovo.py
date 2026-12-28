@@ -519,9 +519,9 @@ def verify_plausibility(rep, main):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--raw", default=os.path.join(
-        HERE, "results_coupling_user", "raw.csv"))
+        HERE, "results", "main", "raw_coupled_lovo_loafo.csv"))
     ap.add_argument("--tables", default=os.path.join(
-        HERE, "results_coupling_user", "tables"))
+        HERE, "tables"))
     ap.add_argument("--skip-reference", action="store_true",
                     help="skip the C2 seed-0 regression (synthetic tests only)")
     ap.add_argument("--report", default="verify_c5_lovo_report.txt",

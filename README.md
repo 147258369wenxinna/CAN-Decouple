@@ -97,6 +97,7 @@ python3 tools/plot_frame_pilot_4veh.py
 # 53 automated consistency checks over the aggregated tables
 python3 verify_c4.py --raw results/main/raw_coupled_lovo_loafo.csv \
                      --tables tables --skip-reference
+python3 verify_c5_lovo.py    # 51 additional LOVO checks
 ```
 
 `analysis/table3_stats.py` should print, among other rows:

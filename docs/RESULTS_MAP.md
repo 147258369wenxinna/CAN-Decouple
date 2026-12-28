@@ -16,11 +16,11 @@ experiment must be retrained from the dataset.
 | Table S19 (cluster bootstrap) | `results/main/raw_coupled_lovo_loafo.csv` | `tools/cluster_sensitivity.py` | regenerate |
 | Table S20 (boundary purge) | — | `exp_coupling.py --boundary-purge` | rerun |
 | Table S21 (factorial decomposition) | same as Table III | `analysis/table3_stats.py` section 3 | regenerate |
-| Table S22 (threshold rule) | `results/revision/threshold_rule_raw.csv`, `results/revision/deploy_summary.csv`, `results/revision/oracle_scores/*.npz` | derived from score dumps | regenerate (summary) |
+| Table S22 (threshold rule) | `results/revision/threshold_rule_raw.csv`, `results/revision/deploy_summary.csv`, `results/revision/oracle_scores/*.npz` | `analyze_c13.py results/revision/threshold_rule_raw.csv` | regenerate (summary) |
 | Table S23 (attack budget) | `results/revision/attack_budget_raw.csv` | `tools/c28_attack_sensitivity.py` | included; rerun to regenerate |
 | Table S24 (recording-disjoint split) | `results/revision/recording_disjoint_raw.csv` | `tools/c28_recording_disjoint.py` | included; rerun to regenerate |
 | Table S25 (runtime) | `train_s` column of any raw CSV | — | regenerate |
-| Vocabulary ablation | `results/main/raw_ablation_n64.csv` | `analyze_c6.py` | regenerate |
+| Vocabulary ablation | `results/main/raw_ablation_ctrl.csv`, `raw_ablation_n64.csv` | `analyze_c6.py --control results/main/raw_ablation_ctrl.csv --abl results/main/raw_ablation_n64.csv --name n_ids=64` | regenerate |
 | Calibration-prior ablation | `results/main/raw_calib_bal.csv`, `raw_calib_bal_c.csv` | `analyze_c6.py` | regenerate |
 | Federated rerun check | `results/main/raw_fed_check.csv` | — | included |
 | ECE LOVO check | `results/main/raw_ece_lovo.csv` | — | included |
